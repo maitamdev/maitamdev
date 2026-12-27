@@ -42,8 +42,6 @@
     <img src="https://img.shields.io/github/stars/maitamdev?affiliations=OWNER&style=for-the-badge&color=F59E0B" alt="Stars" />
   </p>
   <p>
-    <a href="https://user-badge.committers.top/vietnam_public/maitamdev"><img src="https://user-badge.committers.top/vietnam_public/maitamdev.svg" height="26" alt="Vietnam public committers rank" /></a>
-    <a href="https://user-badge.committers.top/vietnam_private/maitamdev"><img src="https://user-badge.committers.top/vietnam_private/maitamdev.svg" height="26" alt="Vietnam private committers rank" /></a>
   </p>
 </div>
 
